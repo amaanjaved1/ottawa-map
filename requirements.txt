@@ -1,0 +1,10 @@
+numpy
+shapely
+pyproj
+manifold3d
+requests
+rasterio
+trimesh
+scipy
+networkx
+matplotlib
